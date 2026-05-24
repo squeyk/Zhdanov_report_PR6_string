@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Zhdanov_report_PR6_string/Zhdanov_report_PR6_string.vcxproj" />
+</Solution>
